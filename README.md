@@ -6,6 +6,7 @@ A browser based personal executive education academy. The site is a single stati
 
 - Executive learning dashboard and a structured study schedule
 - Ten corporate strategy modules plus the Executive Readiness Capstone
+- Original self-contained class notes, application steps, and work products so the course can be completed when books are unavailable
 - Interactive assessments with scoring and feedback
 - Executive exercises and simulations using fictional government contracting and enterprise examples
 - Personal notes, searchable strategy glossary, and War Room relationship register
@@ -26,7 +27,7 @@ Open `index.html` in a current browser. No installation or build command is requ
 1. Edit `index.html` in the repository root.
 2. Keep the application self contained; avoid paid services, external dependencies, and backend storage unless the privacy model is intentionally redesigned.
 3. Keep examples fictional and remove personal or employer identifiers from public content.
-4. To add a learning module or future learning track, extend the `modules` data near the start of the script. Each module includes its schedule day, estimated time, learning content, application example, exercise, reading references, and assessment questions. Progress uses the module count dynamically.
+4. To add a learning module or future learning track, extend the `modules` data near the start of the script. Each module includes its schedule day, estimated time, learning content, self-contained class notes, application example, exercise, optional reading references, and assessment questions. Progress uses the module count dynamically.
 5. Commit changes to the `main` branch. GitHub Pages publishes the root directory from `main`.
 
 ## GitHub Pages
